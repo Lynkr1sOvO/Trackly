@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 通知栏小图标：与应用图标同一个“T + 圆点”，裁掉四周留白；系统只用它的形状 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="46"
+    android:viewportHeight="46">
+    <group
+        android:translateX="-31"
+        android:translateY="-31">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M38.5,33h31a5.5,5.5 0,0 1,5.5 5.5a5.5,5.5 0,0 1,-5.5 5.5h-31a5.5,5.5 0,0 1,-5.5 -5.5a5.5,5.5 0,0 1,5.5 -5.5z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M54,33a5.5,5.5 0,0 1,5.5 5.5v31a5.5,5.5 0,0 1,-5.5 5.5a5.5,5.5 0,0 1,-5.5 -5.5v-31a5.5,5.5 0,0 1,5.5 -5.5z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M64,66.5a5.5,5.5 0,1 0,11 0a5.5,5.5 0,1 0,-11 0z" />
+    </group>
+</vector>

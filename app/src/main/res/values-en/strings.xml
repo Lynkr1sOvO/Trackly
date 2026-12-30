@@ -1,0 +1,456 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="tab_home">Records</string>
+    <string name="tab_calendar">Calendar</string>
+    <string name="tab_stats">Stats</string>
+    <string name="tab_accounts">Assets</string>
+    <string name="tab_me">Me</string>
+
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_confirm">OK</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_close">Close</string>
+    <string name="action_back">Back</string>
+    <string name="action_done">Done</string>
+    <string name="action_archive">Archive</string>
+    <string name="action_unarchive">Unarchive</string>
+
+    <string name="type_expense">Expense</string>
+    <string name="type_income">Income</string>
+    <string name="type_transfer">Transfer</string>
+
+    <string name="summary_expense">Spent</string>
+    <string name="summary_income">Income</string>
+    <string name="summary_balance">Net</string>
+
+    <string name="pattern_year_month">MMMM yyyy</string>
+    <string name="pattern_month_day">MMM d</string>
+    <string name="pattern_full_date">MMM d, yyyy</string>
+    <string name="pattern_year">yyyy</string>
+    <string name="pattern_date_time">MMM d, yyyy HH:mm</string>
+    <string name="pattern_weekday">EEE</string>
+    <string name="pattern_day">d</string>
+    <string name="today">Today</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="prev_period">Previous</string>
+    <string name="next_period">Next</string>
+    <string name="month_picker_title">Pick a month</string>
+
+    <string name="home_empty_title">Nothing recorded this month</string>
+    <string name="home_empty_body">Tap + to add your first record</string>
+    <string name="home_day_expense">Out %1$s</string>
+    <string name="home_day_income">In %1$s</string>
+    <string name="record_deleted">Record deleted</string>
+    <string name="add_record">Add record</string>
+    <string name="calendar_empty">Nothing on this day. Tap + to add a record</string>
+    <string name="budget_card_title">This month\'s budget</string>
+    <string name="budget_card_left">%1$s left</string>
+    <string name="budget_card_over">Over by %1$s</string>
+    <string name="budget_card_used">%1$d%% used</string>
+
+    <string name="editor_note_hint">Add a note</string>
+    <string name="editor_note_title">Note</string>
+    <string name="editor_error_amount">Enter an amount</string>
+    <string name="editor_error_amount_too_large">Amount is too large</string>
+    <string name="editor_error_category">Pick a category</string>
+    <string name="editor_error_account">Pick an account</string>
+    <string name="editor_error_to_account">Pick the destination account</string>
+    <string name="editor_error_same_account">Choose two different accounts</string>
+    <string name="editor_from_account">From</string>
+    <string name="editor_to_account">To</string>
+    <string name="editor_again">Next</string>
+    <string name="editor_saved">Saved</string>
+    <string name="editor_delete_title">Delete this record?</string>
+    <string name="editor_delete_body">This can\'t be undone.</string>
+    <string name="editor_no_accounts">No accounts yet. Add one on the Assets tab first.</string>
+    <string name="editor_swap_accounts">Swap accounts</string>
+    <string name="editor_choose_account">Choose an account</string>
+    <string name="editor_manage_categories">Manage</string>
+    <string name="keypad_backspace">Backspace</string>
+
+    <string name="alert_budget_total_warning">%1$d%% of this month\'s budget used</string>
+    <string name="alert_budget_total_over">Monthly budget exceeded by %1$s</string>
+    <string name="alert_budget_category_warning">%1$s budget is %2$d%% used</string>
+    <string name="alert_budget_category_over">%1$s budget exceeded by %2$s</string>
+
+    <string name="categories_title">Categories</string>
+    <string name="category_new">New category</string>
+    <string name="category_edit">Edit category</string>
+    <string name="category_name">Name</string>
+    <string name="category_name_hint">e.g. Coffee</string>
+    <string name="category_icon">Icon</string>
+    <string name="category_color">Color</string>
+    <string name="category_archived_section">Archived</string>
+    <string name="category_archived_hint">Archived categories are hidden when adding records; history is kept</string>
+    <string name="category_subcategories">Subcategories</string>
+    <string name="category_subcategories_hint">After picking a category when recording, tap a subcategory instead of typing a note. Changes apply when you save.</string>
+    <string name="subcategory_add">Add subcategory</string>
+    <string name="subcategory_new_title">New subcategory</string>
+    <string name="subcategory_edit_title">Edit subcategory</string>
+    <string name="subcategory_name_hint">e.g. Lunch</string>
+    <string name="subcategory_error_duplicate">This subcategory already exists</string>
+    <string name="subcategory_delete_title">Delete subcategory?</string>
+    <plurals name="subcategory_delete_in_use">
+        <item quantity="one">%1$d record uses “%2$s”. It will stay under “%3$s”, just without a subcategory.</item>
+        <item quantity="other">%1$d records use “%2$s”. They will stay under “%3$s”, just without a subcategory.</item>
+    </plurals>
+    <string name="category_delete_title">Delete category?</string>
+    <string name="category_delete_body">This category has no records yet, so it can be deleted.</string>
+    <plurals name="category_delete_blocked">
+        <item quantity="one">This category has %1$d record and can\'t be deleted. Archive it instead to hide it from new records while keeping history.</item>
+        <item quantity="other">This category has %1$d records and can\'t be deleted. Archive it instead to hide it from new records while keeping history.</item>
+    </plurals>
+    <string name="category_error_name">Enter a name</string>
+    <string name="category_error_duplicate">A category with this name already exists</string>
+
+    <string name="seed_cat_food">Food</string>
+    <string name="seed_cat_transport">Transport</string>
+    <string name="seed_cat_shopping">Shopping</string>
+    <string name="seed_cat_daily">Daily needs</string>
+    <string name="seed_cat_housing">Housing</string>
+    <string name="seed_cat_telecom">Phone &amp; internet</string>
+    <string name="seed_cat_fun">Fun</string>
+    <string name="seed_cat_health">Health</string>
+    <string name="seed_cat_learning">Learning</string>
+    <string name="seed_cat_gifts">Gifts</string>
+    <string name="seed_cat_travel">Travel</string>
+    <string name="seed_cat_other">Other</string>
+    <string name="seed_cat_salary">Salary</string>
+    <string name="seed_cat_bonus">Bonus</string>
+    <string name="seed_cat_investment">Investment</string>
+    <string name="seed_cat_red_packet">Red packet</string>
+    <string name="seed_cat_refund">Refund</string>
+    <string name="seed_cat_income_other">Other</string>
+    <!-- Default subcategories, written once in the system language at install or upgrade -->
+    <string-array name="seed_sub_food">
+        <item>Breakfast</item>
+        <item>Lunch</item>
+        <item>Dinner</item>
+        <item>Late snack</item>
+        <item>Takeout</item>
+        <item>Groceries</item>
+        <item>Fruit</item>
+        <item>Snacks</item>
+        <item>Drinks</item>
+        <item>Eating out</item>
+    </string-array>
+    <string-array name="seed_sub_transport">
+        <item>Metro</item>
+        <item>Bus</item>
+        <item>Taxi</item>
+        <item>Bike share</item>
+        <item>Fuel</item>
+        <item>Parking</item>
+        <item>Train</item>
+        <item>Flight</item>
+    </string-array>
+    <string-array name="seed_sub_shopping">
+        <item>Clothing</item>
+        <item>Shoes &amp; bags</item>
+        <item>Electronics</item>
+        <item>Appliances</item>
+        <item>Beauty</item>
+        <item>Home goods</item>
+    </string-array>
+    <string-array name="seed_sub_daily">
+        <item>Supermarket</item>
+        <item>Household</item>
+        <item>Toiletries</item>
+        <item>Haircut</item>
+        <item>Shipping</item>
+    </string-array>
+    <string-array name="seed_sub_housing">
+        <item>Rent</item>
+        <item>Mortgage</item>
+        <item>Property fee</item>
+        <item>Water</item>
+        <item>Electricity</item>
+        <item>Gas</item>
+        <item>Repairs</item>
+    </string-array>
+    <string-array name="seed_sub_telecom">
+        <item>Phone bill</item>
+        <item>Broadband</item>
+        <item>Mobile data</item>
+    </string-array>
+    <string-array name="seed_sub_fun">
+        <item>Movies</item>
+        <item>Games</item>
+        <item>Memberships</item>
+        <item>Shows</item>
+        <item>Karaoke</item>
+        <item>Sports</item>
+    </string-array>
+    <string-array name="seed_sub_health">
+        <item>Clinic</item>
+        <item>Medicine</item>
+        <item>Checkups</item>
+        <item>Dental</item>
+    </string-array>
+    <string-array name="seed_sub_learning">
+        <item>Tuition</item>
+        <item>Courses</item>
+        <item>Books</item>
+        <item>Exams</item>
+        <item>Stationery</item>
+    </string-array>
+    <string-array name="seed_sub_gifts">
+        <item>Red packets</item>
+        <item>Presents</item>
+        <item>Treats</item>
+        <item>Gift money</item>
+        <item>For parents</item>
+    </string-array>
+    <string-array name="seed_sub_travel">
+        <item>Transport</item>
+        <item>Lodging</item>
+        <item>Tickets</item>
+        <item>Food</item>
+        <item>Souvenirs</item>
+    </string-array>
+    <string-array name="seed_sub_salary">
+        <item>Monthly pay</item>
+        <item>Overtime</item>
+        <item>Allowance</item>
+    </string-array>
+    <string-array name="seed_sub_bonus">
+        <item>Annual bonus</item>
+        <item>Performance</item>
+        <item>Commission</item>
+    </string-array>
+    <string-array name="seed_sub_investment">
+        <item>Interest</item>
+        <item>Funds</item>
+        <item>Stocks</item>
+        <item>Dividends</item>
+    </string-array>
+    <string-array name="seed_sub_income_other">
+        <item>Side jobs</item>
+        <item>Reimbursed</item>
+        <item>Resale</item>
+    </string-array>
+    <string name="seed_acc_cash">Cash</string>
+    <string name="seed_acc_wechat">WeChat Pay</string>
+    <string name="seed_acc_alipay">Alipay</string>
+    <string name="seed_acc_bank">Bank card</string>
+
+    <string name="account_type_cash">Cash</string>
+    <string name="account_type_debit">Debit card</string>
+    <string name="account_type_credit">Credit card</string>
+    <string name="account_type_alipay">Alipay</string>
+    <string name="account_type_wechat">WeChat Pay</string>
+    <string name="account_type_other">Other</string>
+    <string name="accounts_net_worth">Net worth</string>
+    <string name="accounts_assets">Assets</string>
+    <string name="accounts_liabilities">Liabilities</string>
+    <string name="accounts_add">Add account</string>
+    <string name="accounts_transfer">Transfer</string>
+    <string name="accounts_archived_header">Archived (%1$d)</string>
+    <string name="accounts_empty">No accounts yet</string>
+    <string name="account_new">New account</string>
+    <string name="account_edit">Edit account</string>
+    <string name="account_name">Account name</string>
+    <string name="account_name_hint">e.g. Everyday card</string>
+    <string name="account_type">Type</string>
+    <string name="account_initial_balance">Starting balance</string>
+    <string name="account_current_debt">Current debt</string>
+    <string name="account_include_net_worth">Include in net worth</string>
+    <string name="account_include_net_worth_desc">Turn off to leave this account out of net worth</string>
+    <string name="account_balance">Balance</string>
+    <string name="account_debt">Debt</string>
+    <string name="account_delete_title">Delete account?</string>
+    <string name="account_delete_body">This account has no records yet, so it can be deleted.</string>
+    <plurals name="account_delete_blocked">
+        <item quantity="one">This account has %1$d record and can\'t be deleted. Archive it instead to hide it from new records while keeping history.</item>
+        <item quantity="other">This account has %1$d records and can\'t be deleted. Archive it instead to hide it from new records while keeping history.</item>
+    </plurals>
+    <string name="account_error_name">Enter an account name</string>
+    <string name="account_error_balance">Enter a valid amount</string>
+    <string name="account_no_records">No records yet</string>
+    <string name="account_archived_badge">Archived</string>
+
+    <string name="stats_month">Month</string>
+    <string name="stats_year">Year</string>
+    <string name="stats_week">Week</string>
+    <string name="stats_total_expense">Total spent</string>
+    <string name="stats_total_income">Total income</string>
+    <string name="stats_daily_average">%1$s per day</string>
+    <string name="stats_ranking">By category</string>
+    <string name="stats_trend_daily">Daily trend</string>
+    <string name="stats_trend_monthly">Monthly trend</string>
+    <string name="stats_empty_expense">No expenses in this period</string>
+    <string name="stats_empty_income">No income in this period</string>
+    <plurals name="records_count">
+        <item quantity="one">%1$d record</item>
+        <item quantity="other">%1$d records</item>
+    </plurals>
+
+    <string name="budget_title">Budget</string>
+    <string name="budget_total">Monthly budget</string>
+    <string name="budget_not_set">Not set</string>
+    <string name="budget_set_total">Set monthly budget</string>
+    <string name="budget_spent">Spent %1$s</string>
+    <string name="budget_daily">%1$s a day</string>
+    <string name="budget_label_left">Left to spend</string>
+    <string name="budget_label_over">Over budget</string>
+    <string name="budget_category_section">Category budgets</string>
+    <string name="budget_add_category">Add category budget</string>
+    <string name="budget_amount">Budget amount</string>
+    <string name="budget_remove">Remove budget</string>
+    <string name="budget_error_amount">Enter a valid amount</string>
+    <string name="budget_pick_category">Choose a category</string>
+    <string name="budget_empty_hint">Set a monthly budget and every expense counts toward it.</string>
+    <string name="budget_no_more_categories">Every expense category already has a budget</string>
+    <plurals name="days_left">
+        <item quantity="one">%1$d day left</item>
+        <item quantity="other">%1$d days left</item>
+    </plurals>
+
+    <string name="settings_title">Me</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_theme">Theme</string>
+    <string name="theme_system">System default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_dynamic_color">Dynamic color</string>
+    <string name="settings_dynamic_color_desc">Match your wallpaper (Android 12+)</string>
+    <string name="settings_color_convention">Income &amp; expense colors</string>
+    <string name="convention_red_income">Red income · green expense</string>
+    <string name="convention_green_income">Green income · red expense</string>
+    <string name="settings_section_bookkeeping">Bookkeeping</string>
+    <string name="settings_categories">Categories</string>
+    <string name="settings_budget">Budget</string>
+    <string name="settings_week_start">Week starts on</string>
+    <string name="week_start_monday">Monday</string>
+    <string name="week_start_sunday">Sunday</string>
+    <string name="settings_section_privacy">Privacy</string>
+    <string name="settings_app_lock">App lock</string>
+    <string name="settings_app_lock_desc">Require fingerprint, face or screen lock to open Trackly</string>
+    <string name="settings_lock_timeout">Lock after</string>
+    <string name="lock_immediate">Immediately</string>
+    <string name="lock_1min">1 minute away</string>
+    <string name="lock_5min">5 minutes away</string>
+    <string name="settings_hide_recents">Hide in recent apps</string>
+    <string name="settings_hide_recents_desc">Don\'t show your ledger in the app switcher</string>
+    <string name="settings_hide_recents_desc_legacy">Don\'t show your ledger in the app switcher (also blocks screenshots)</string>
+    <string name="settings_lock_unavailable">Set up a screen lock, fingerprint or face unlock in system settings first</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_export_backup">Export backup</string>
+    <string name="settings_export_backup_desc">All your data, ready to restore</string>
+    <string name="settings_restore_backup">Restore from backup</string>
+    <string name="settings_restore_backup_desc">Replace current data with a backup file</string>
+    <string name="settings_export_csv">Export CSV</string>
+    <string name="settings_export_csv_desc">All records, opens in Excel</string>
+    <string name="settings_section_about">About</string>
+    <string name="settings_version">Version</string>
+    <string name="settings_privacy_statement">Your ledger stays on this device. Trackly has no account, no ads, and never goes online.</string>
+    <string name="backup_done">Backup exported</string>
+    <string name="backup_failed">Export failed: %1$s</string>
+    <string name="csv_done">CSV exported</string>
+    <string name="restore_confirm_title">Restore from backup?</string>
+    <string name="restore_confirm_body" tools:ignore="PluralsCandidate">Backup from %1$s with %2$d accounts, %3$d categories and %4$d records.\n\nRestoring replaces all current data. A safety copy of your current data is saved inside the app first.</string>
+    <string name="restore_action">Restore</string>
+    <string name="restore_done">Restore complete</string>
+    <string name="restore_failed">Couldn\'t read this backup: %1$s</string>
+    <string name="restore_invalid">This isn\'t a Trackly backup file</string>
+
+    <string name="lock_title">Trackly is locked</string>
+    <string name="lock_unlock">Unlock</string>
+    <string name="lock_prompt_title">Unlock Trackly</string>
+    <string name="lock_prompt_subtitle">Verify it\'s you to see your ledger</string>
+    <string name="lock_enable_title">Turn on app lock</string>
+
+    <string name="csv_header">Date,Time,Type,Amount,Category,Subcategory,Account,To account,Note</string>
+    <!-- Auto recording -->
+    <string name="editor_error_screenshot">No payment found. Try a payment-success or bill-detail screenshot.</string>
+    <string name="editor_recognizing">Reading screenshot…</string>
+    <string name="editor_error_screenshot_unreadable">Couldn\'t read this image. Try another one.</string>
+    <string name="editor_duplicate_hint">There\'s already a %2$s record at %1$s. Possible duplicate.</string>
+    <string name="editor_scan_screenshot">Read a screenshot</string>
+    <string name="share_target_label">Record in Trackly</string>
+    <string name="capture_app_wechat">WeChat</string>
+    <string name="capture_app_alipay">Alipay</string>
+    <string name="capture_app_other">Other</string>
+    <string name="capture_title_expense">%1$s payment %2$s</string>
+    <string name="capture_title_income">%1$s income %2$s</string>
+    <string name="capture_choose_category">Tap to choose a category</string>
+    <string name="capture_public_title">Payment detected</string>
+    <string name="capture_action_record">Record</string>
+    <string name="capture_action_edit">Edit</string>
+    <string name="capture_recorded_title">Recorded %1$s</string>
+    <string name="capture_transfer_title">You just sent money in WeChat</string>
+    <string name="capture_transfer_text">The amount couldn\'t be read. Tap to add it</string>
+    <string name="capture_channel_name">Detected payments</string>
+    <string name="capture_channel_description">Asks you to confirm payments made in WeChat and Alipay</string>
+    <string name="pending_title">To confirm</string>
+    <plurals name="pending_count">
+        <item quantity="one">%d payment</item>
+        <item quantity="other">%d payments</item>
+    </plurals>
+    <string name="pending_ignore">Ignore</string>
+    <string name="pending_ignored">Payment ignored</string>
+    <plurals name="pending_more">
+        <item quantity="one">%d more</item>
+        <item quantity="other">%d more</item>
+    </plurals>
+    <string name="pending_less">Show less</string>
+    <string name="pending_choose_category">No category yet</string>
+    <string name="capture_accessibility_label">Trackly auto recording</string>
+    <string name="capture_accessibility_description">When a payment succeeds in WeChat or Alipay, reads the amount and merchant on that page and asks you to confirm the record. WeChat doesn\'t let transfer pages be read, so after a transfer it takes one screenshot of the result page and discards it once read; you can turn this off in Trackly. Only those two apps are read, nothing else, and it never taps or types. Everything happens on your phone; Trackly has no internet permission.</string>
+    <string name="auto_record_title">Auto recording</string>
+    <string name="auto_record_intro">Trackly can spot payments you make in WeChat and Alipay so you only need to confirm them. You can also hand it a payment screenshot.</string>
+    <string name="auto_record_section_realtime">Real-time</string>
+    <string name="auto_record_accessibility">Accessibility recognition</string>
+    <string name="auto_record_accessibility_desc">Reads only WeChat and Alipay payment pages</string>
+    <string name="auto_record_transfer">WeChat transfers</string>
+    <string name="auto_record_transfer_desc">WeChat doesn\'t let transfer pages be read, so one screenshot of the result page is taken and discarded once read</string>
+    <string name="auto_record_on">On</string>
+    <string name="auto_record_off">Off</string>
+    <string name="auto_record_notifications">Confirmation notifications</string>
+    <string name="auto_record_notifications_desc">Ask you to confirm each detected payment</string>
+    <string name="auto_record_background">Allow background activity</string>
+    <string name="auto_record_background_desc">In App info → Battery, allow auto-launch and background activity so the system doesn\'t stop recognition</string>
+    <string name="auto_record_running">Running</string>
+    <string name="auto_record_stopped">Not running</string>
+    <string name="auto_record_stopped_hint">The system stopped the recognition service, so payments won\'t be detected. Turn “Trackly auto recording” off and on again in Accessibility settings, and allow Trackly to auto-launch and run in the background in App info → Battery, or it will be stopped again.</string>
+    <string name="auto_record_restricted_hint">If the switch is greyed out or says “Restricted setting”: open App info, tap ⋮ → “Allow restricted settings”, then come back and turn it on.</string>
+    <string name="auto_record_section_screenshot">Screenshots</string>
+    <string name="auto_record_try_screenshot">Try a screenshot</string>
+    <string name="auto_record_screenshot_desc">A payment-success page or bill detail. Usually just share it from the screenshot preview to “Record in Trackly”, or tap the scan button when adding a record</string>
+    <string name="auto_record_section_learned">Remembered choices</string>
+    <string name="auto_record_learned">Remembered merchants</string>
+    <string name="auto_record_learned_desc">The same merchant gets the category you picked last time</string>
+    <plurals name="auto_record_learned_count">
+        <item quantity="one">%d</item>
+        <item quantity="other">%d</item>
+    </plurals>
+    <string name="auto_record_clear_title">Clear remembered choices?</string>
+    <string name="auto_record_clear_body">You\'ll need to choose categories and accounts again for each merchant and payment method. Existing records are not affected.</string>
+    <string name="auto_record_clear">Clear</string>
+    <string name="auto_record_section_diagnostics">Diagnostics</string>
+    <string name="auto_record_diagnostics">Recognition diagnostics</string>
+    <string name="auto_record_diagnostics_desc">Keeps recent texts and page events, in memory only, to find out why something was missed. While on, any WeChat or Alipay page is recorded, chats included. Turn it off when done; that clears it</string>
+    <string name="auto_record_diagnostics_empty">Open a payment page in WeChat or Alipay, or read a screenshot, to see what Trackly reads</string>
+    <string name="auto_record_diagnostics_none">No payment found</string>
+    <string name="auto_record_diagnostics_failed">Couldn\'t read</string>
+    <string name="auto_record_diagnostics_screenshot">Screenshot</string>
+    <string name="auto_record_diagnostics_events">Page events</string>
+    <string name="auto_record_diagnostics_event_state">page</string>
+    <string name="auto_record_diagnostics_event_content">change</string>
+    <string name="auto_record_diagnostics_too_old">Paid more than 10 minutes ago, not notified</string>
+    <string name="auto_record_diagnostics_repeated">Same payment handled in the last 30 seconds</string>
+    <string name="auto_record_diagnostics_existing">Already captured, not notified again</string>
+    <string name="auto_record_diagnostics_notified">Notified</string>
+    <string name="auto_record_diagnostics_no_permission">No notification permission, added to pending only</string>
+    <string name="page_kind_success">Payment</string>
+    <string name="page_kind_detail">Bill detail</string>
+    <string name="page_kind_refund">Refund</string>
+    <string name="page_kind_receipt">Received</string>
+    <string name="auto_record_privacy">All recognition happens on your phone. Trackly has no internet permission, so nothing it reads leaves your device.</string>
+
+    <string name="shortcut_add_short">Add</string>
+    <string name="shortcut_add_long">Add a record</string>
+</resources>

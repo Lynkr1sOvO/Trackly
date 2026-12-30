@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 长按桌面图标出现“记一笔”。targetPackage 必须与 applicationId 一致，改包名时同步修改。 -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:enabled="true"
+        android:icon="@mipmap/ic_shortcut_add"
+        android:shortcutId="add_record"
+        android:shortcutLongLabel="@string/shortcut_add_long"
+        android:shortcutShortLabel="@string/shortcut_add_short">
+        <intent
+            android:action="com.trackly.app.action.ADD_RECORD"
+            android:targetClass="com.trackly.app.MainActivity"
+            android:targetPackage="com.trackly.app" />
+    </shortcut>
+</shortcuts>

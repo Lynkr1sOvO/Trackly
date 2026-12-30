@@ -1,0 +1,465 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Trackly</string>
+
+    <!-- 底部导航 -->
+    <string name="tab_home">明细</string>
+    <string name="tab_calendar">日历</string>
+    <string name="tab_stats">统计</string>
+    <string name="tab_accounts">资产</string>
+    <string name="tab_me">我的</string>
+
+    <!-- 通用 -->
+    <string name="action_save">保存</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_delete">删除</string>
+    <string name="action_confirm">确定</string>
+    <string name="action_undo">撤销</string>
+    <string name="action_edit">编辑</string>
+    <string name="action_close">关闭</string>
+    <string name="action_back">返回</string>
+    <string name="action_done">完成</string>
+    <string name="action_archive">归档</string>
+    <string name="action_unarchive">取消归档</string>
+
+    <string name="type_expense">支出</string>
+    <string name="type_income">收入</string>
+    <string name="type_transfer">转账</string>
+
+    <string name="summary_expense">支出</string>
+    <string name="summary_income">收入</string>
+    <string name="summary_balance">结余</string>
+
+    <!-- 日期格式（java.time 模式） -->
+    <string name="pattern_year_month">yyyy年M月</string>
+    <string name="pattern_month_day">M月d日</string>
+    <string name="pattern_full_date">yyyy年M月d日</string>
+    <string name="pattern_year">yyyy年</string>
+    <string name="pattern_date_time">yyyy年M月d日 HH:mm</string>
+    <string name="pattern_weekday">E</string>
+    <string name="pattern_day">d日</string>
+    <string name="today">今天</string>
+    <string name="yesterday">昨天</string>
+    <string name="prev_period">上一页</string>
+    <string name="next_period">下一页</string>
+    <string name="month_picker_title">选择月份</string>
+
+    <!-- 明细首页 -->
+    <string name="home_empty_title">这个月还没有记账</string>
+    <string name="home_empty_body">点右下角的 + 记下第一笔</string>
+    <string name="home_day_expense">支出 %1$s</string>
+    <string name="home_day_income">收入 %1$s</string>
+    <string name="record_deleted">已删除一笔记录</string>
+    <string name="add_record">记一笔</string>
+    <string name="calendar_empty">这一天没有记录，点 + 补记</string>
+    <string name="budget_card_title">本月预算</string>
+    <string name="budget_card_left">剩余 %1$s</string>
+    <string name="budget_card_over">已超支 %1$s</string>
+    <string name="budget_card_used">已用 %1$d%%</string>
+
+    <!-- 记一笔 -->
+    <string name="editor_note_hint">添加备注</string>
+    <string name="editor_note_title">备注</string>
+    <string name="editor_error_amount">请输入金额</string>
+    <string name="editor_error_amount_too_large">金额过大</string>
+    <string name="editor_error_category">请选择分类</string>
+    <string name="editor_error_account">请选择账户</string>
+    <string name="editor_error_to_account">请选择转入账户</string>
+    <string name="editor_error_same_account">转出和转入账户不能相同</string>
+    <string name="editor_from_account">转出</string>
+    <string name="editor_to_account">转入</string>
+    <string name="editor_again">再记</string>
+    <string name="editor_saved">已记下</string>
+    <string name="editor_delete_title">删除这笔记录？</string>
+    <string name="editor_delete_body">删除后无法恢复。</string>
+    <string name="editor_no_accounts">还没有可用账户，请先在资产页添加</string>
+    <string name="editor_swap_accounts">交换转出和转入账户</string>
+    <string name="editor_choose_account">选择账户</string>
+    <string name="editor_manage_categories">管理</string>
+    <string name="keypad_backspace">退格</string>
+
+    <!-- 预算提醒 -->
+    <string name="alert_budget_total_warning">本月总预算已用 %1$d%%</string>
+    <string name="alert_budget_total_over">本月总预算已超支 %1$s</string>
+    <string name="alert_budget_category_warning">%1$s预算已用 %2$d%%</string>
+    <string name="alert_budget_category_over">%1$s预算已超支 %2$s</string>
+
+    <!-- 分类 -->
+    <string name="categories_title">分类管理</string>
+    <string name="category_new">新建分类</string>
+    <string name="category_edit">编辑分类</string>
+    <string name="category_name">名称</string>
+    <string name="category_name_hint">例如：咖啡</string>
+    <string name="category_icon">图标</string>
+    <string name="category_color">颜色</string>
+    <string name="category_archived_section">已归档</string>
+    <string name="category_archived_hint">归档后不再出现在记账页，历史记录保留</string>
+    <string name="category_subcategories">子分类</string>
+    <string name="category_subcategories_hint">记账时选好分类，再点一个子分类，就不用每次写备注了。改动在保存后生效。</string>
+    <string name="subcategory_add">添加子分类</string>
+    <string name="subcategory_new_title">新建子分类</string>
+    <string name="subcategory_edit_title">编辑子分类</string>
+    <string name="subcategory_name_hint">例如：午餐</string>
+    <string name="subcategory_error_duplicate">已经有这个子分类了</string>
+    <string name="subcategory_delete_title">删除子分类？</string>
+    <plurals name="subcategory_delete_in_use">
+        <item quantity="other">有 %1$d 笔记录用了「%2$s」。删除后它们仍归在「%3$s」下，只是不再标注子分类。</item>
+    </plurals>
+    <string name="category_delete_title">删除分类？</string>
+    <string name="category_delete_body">这个分类还没有任何记录，可以直接删除。</string>
+    <plurals name="category_delete_blocked">
+        <item quantity="other">这个分类下有 %1$d 笔记录，不能删除。可以把它归档：不再出现在记账页，历史记录保留。</item>
+    </plurals>
+    <string name="category_error_name">请输入名称</string>
+    <string name="category_error_duplicate">已有同名分类</string>
+
+    <!-- 预置分类与账户 -->
+    <string name="seed_cat_food">餐饮</string>
+    <string name="seed_cat_transport">交通</string>
+    <string name="seed_cat_shopping">购物</string>
+    <string name="seed_cat_daily">日用</string>
+    <string name="seed_cat_housing">住房</string>
+    <string name="seed_cat_telecom">通讯</string>
+    <string name="seed_cat_fun">娱乐</string>
+    <string name="seed_cat_health">医疗</string>
+    <string name="seed_cat_learning">教育</string>
+    <string name="seed_cat_gifts">人情</string>
+    <string name="seed_cat_travel">旅行</string>
+    <string name="seed_cat_other">其他</string>
+    <string name="seed_cat_salary">工资</string>
+    <string name="seed_cat_bonus">奖金</string>
+    <string name="seed_cat_investment">理财</string>
+    <string name="seed_cat_red_packet">红包</string>
+    <string name="seed_cat_refund">退款</string>
+    <string name="seed_cat_income_other">其他</string>
+    <!-- 预置子分类：首次安装或从旧版本升级时按当时的系统语言写入 -->
+    <string-array name="seed_sub_food">
+        <item>早餐</item>
+        <item>午餐</item>
+        <item>晚餐</item>
+        <item>夜宵</item>
+        <item>外卖</item>
+        <item>买菜</item>
+        <item>水果</item>
+        <item>零食</item>
+        <item>饮品</item>
+        <item>聚餐</item>
+    </string-array>
+    <string-array name="seed_sub_transport">
+        <item>地铁</item>
+        <item>公交</item>
+        <item>打车</item>
+        <item>共享单车</item>
+        <item>加油</item>
+        <item>停车</item>
+        <item>火车</item>
+        <item>飞机</item>
+    </string-array>
+    <string-array name="seed_sub_shopping">
+        <item>服饰</item>
+        <item>鞋包</item>
+        <item>数码</item>
+        <item>家电</item>
+        <item>美妆</item>
+        <item>家居</item>
+    </string-array>
+    <string-array name="seed_sub_daily">
+        <item>超市</item>
+        <item>日用品</item>
+        <item>洗护</item>
+        <item>理发</item>
+        <item>快递</item>
+    </string-array>
+    <string-array name="seed_sub_housing">
+        <item>房租</item>
+        <item>房贷</item>
+        <item>物业</item>
+        <item>水费</item>
+        <item>电费</item>
+        <item>燃气</item>
+        <item>维修</item>
+    </string-array>
+    <string-array name="seed_sub_telecom">
+        <item>话费</item>
+        <item>宽带</item>
+        <item>流量</item>
+    </string-array>
+    <string-array name="seed_sub_fun">
+        <item>电影</item>
+        <item>游戏</item>
+        <item>会员</item>
+        <item>演出</item>
+        <item>KTV</item>
+        <item>运动</item>
+    </string-array>
+    <string-array name="seed_sub_health">
+        <item>门诊</item>
+        <item>药品</item>
+        <item>体检</item>
+        <item>牙科</item>
+    </string-array>
+    <string-array name="seed_sub_learning">
+        <item>学费</item>
+        <item>课程</item>
+        <item>书籍</item>
+        <item>考试</item>
+        <item>文具</item>
+    </string-array>
+    <string-array name="seed_sub_gifts">
+        <item>红包</item>
+        <item>礼物</item>
+        <item>请客</item>
+        <item>随礼</item>
+        <item>孝敬长辈</item>
+    </string-array>
+    <string-array name="seed_sub_travel">
+        <item>交通</item>
+        <item>住宿</item>
+        <item>门票</item>
+        <item>餐饮</item>
+        <item>纪念品</item>
+    </string-array>
+    <string-array name="seed_sub_salary">
+        <item>月薪</item>
+        <item>加班费</item>
+        <item>补贴</item>
+    </string-array>
+    <string-array name="seed_sub_bonus">
+        <item>年终奖</item>
+        <item>绩效奖</item>
+        <item>提成</item>
+    </string-array>
+    <string-array name="seed_sub_investment">
+        <item>利息</item>
+        <item>基金</item>
+        <item>股票</item>
+        <item>分红</item>
+    </string-array>
+    <string-array name="seed_sub_income_other">
+        <item>兼职</item>
+        <item>报销</item>
+        <item>二手转卖</item>
+    </string-array>
+    <string name="seed_acc_cash">现金</string>
+    <string name="seed_acc_wechat">微信</string>
+    <string name="seed_acc_alipay">支付宝</string>
+    <string name="seed_acc_bank">银行卡</string>
+
+    <!-- 资产 -->
+    <string name="account_type_cash">现金</string>
+    <string name="account_type_debit">储蓄卡</string>
+    <string name="account_type_credit">信用卡</string>
+    <string name="account_type_alipay">支付宝</string>
+    <string name="account_type_wechat">微信</string>
+    <string name="account_type_other">其他</string>
+    <string name="accounts_net_worth">净资产</string>
+    <string name="accounts_assets">资产</string>
+    <string name="accounts_liabilities">负债</string>
+    <string name="accounts_add">添加账户</string>
+    <string name="accounts_transfer">转账</string>
+    <string name="accounts_archived_header">已归档（%1$d）</string>
+    <string name="accounts_empty">还没有账户</string>
+    <string name="account_new">新建账户</string>
+    <string name="account_edit">编辑账户</string>
+    <string name="account_name">账户名称</string>
+    <string name="account_name_hint">例如：招商银行卡</string>
+    <string name="account_type">类型</string>
+    <string name="account_initial_balance">初始余额</string>
+    <string name="account_current_debt">当前欠款</string>
+    <string name="account_include_net_worth">计入净资产</string>
+    <string name="account_include_net_worth_desc">关闭后这个账户不参与净资产计算</string>
+    <string name="account_balance">余额</string>
+    <string name="account_debt">欠款</string>
+    <string name="account_delete_title">删除账户？</string>
+    <string name="account_delete_body">这个账户还没有任何记录，可以直接删除。</string>
+    <plurals name="account_delete_blocked">
+        <item quantity="other">这个账户有 %1$d 笔记录，不能删除。可以把它归档：不再出现在记账页，历史记录保留。</item>
+    </plurals>
+    <string name="account_error_name">请输入账户名称</string>
+    <string name="account_error_balance">请输入有效金额</string>
+    <string name="account_no_records">还没有记录</string>
+    <string name="account_archived_badge">已归档</string>
+
+    <!-- 统计 -->
+    <string name="stats_month">月</string>
+    <string name="stats_year">年</string>
+    <string name="stats_week">周</string>
+    <string name="stats_total_expense">总支出</string>
+    <string name="stats_total_income">总收入</string>
+    <string name="stats_daily_average">日均 %1$s</string>
+    <string name="stats_ranking">分类排行</string>
+    <string name="stats_trend_daily">每日趋势</string>
+    <string name="stats_trend_monthly">每月趋势</string>
+    <string name="stats_empty_expense">这段时间没有支出</string>
+    <string name="stats_empty_income">这段时间没有收入</string>
+    <plurals name="records_count">
+        <item quantity="other">%1$d 笔</item>
+    </plurals>
+
+    <!-- 预算 -->
+    <string name="budget_title">预算</string>
+    <string name="budget_total">本月总预算</string>
+    <string name="budget_not_set">未设置</string>
+    <string name="budget_set_total">设置总预算</string>
+    <string name="budget_spent">已花 %1$s</string>
+    <string name="budget_daily">日均可用 %1$s</string>
+    <string name="budget_label_left">剩余</string>
+    <string name="budget_label_over">已超支</string>
+    <string name="budget_category_section">分类预算</string>
+    <string name="budget_add_category">添加分类预算</string>
+    <string name="budget_amount">预算金额</string>
+    <string name="budget_remove">移除预算</string>
+    <string name="budget_error_amount">请输入有效金额</string>
+    <string name="budget_pick_category">选择分类</string>
+    <string name="budget_empty_hint">设置一个月度预算，每一笔支出都会自动计入。</string>
+    <string name="budget_no_more_categories">所有支出分类都已设置预算</string>
+    <plurals name="days_left">
+        <item quantity="other">还剩 %1$d 天</item>
+    </plurals>
+
+    <!-- 我的 / 设置 -->
+    <string name="settings_title">我的</string>
+    <string name="settings_section_appearance">外观</string>
+    <string name="settings_theme">主题</string>
+    <string name="theme_system">跟随系统</string>
+    <string name="theme_light">浅色</string>
+    <string name="theme_dark">深色</string>
+    <string name="settings_dynamic_color">动态取色</string>
+    <string name="settings_dynamic_color_desc">跟随壁纸配色（Android 12 及以上）</string>
+    <string name="settings_color_convention">收支配色</string>
+    <string name="convention_red_income">红色收入 · 绿色支出</string>
+    <string name="convention_green_income">绿色收入 · 红色支出</string>
+    <string name="settings_section_bookkeeping">记账</string>
+    <string name="settings_categories">分类管理</string>
+    <string name="settings_budget">预算</string>
+    <string name="settings_week_start">每周起始日</string>
+    <string name="week_start_monday">周一</string>
+    <string name="week_start_sunday">周日</string>
+    <string name="settings_section_privacy">隐私</string>
+    <string name="settings_app_lock">应用锁</string>
+    <string name="settings_app_lock_desc">打开 Trackly 时验证指纹、面容或锁屏密码</string>
+    <string name="settings_lock_timeout">锁定时机</string>
+    <string name="lock_immediate">离开后立即锁定</string>
+    <string name="lock_1min">离开 1 分钟后</string>
+    <string name="lock_5min">离开 5 分钟后</string>
+    <string name="settings_hide_recents">隐藏最近任务预览</string>
+    <string name="settings_hide_recents_desc">在多任务界面不显示账本内容</string>
+    <string name="settings_hide_recents_desc_legacy">在多任务界面不显示账本内容（同时会禁止截屏）</string>
+    <string name="settings_lock_unavailable">请先在系统设置中设置锁屏密码、指纹或面容</string>
+    <string name="settings_section_data">数据</string>
+    <string name="settings_export_backup">导出备份</string>
+    <string name="settings_export_backup_desc">包含全部数据，可用于恢复</string>
+    <string name="settings_restore_backup">从备份恢复</string>
+    <string name="settings_restore_backup_desc">用备份文件替换当前数据</string>
+    <string name="settings_export_csv">导出 CSV</string>
+    <string name="settings_export_csv_desc">全部记录，可用 Excel 打开</string>
+    <string name="settings_section_about">关于</string>
+    <string name="settings_version">版本</string>
+    <string name="settings_privacy_statement">你的账本只保存在这台设备上。Trackly 没有账号、没有广告，也不会联网。</string>
+    <string name="backup_done">备份已导出</string>
+    <string name="backup_failed">导出失败：%1$s</string>
+    <string name="csv_done">CSV 已导出</string>
+    <string name="restore_confirm_title">从备份恢复？</string>
+    <string name="restore_confirm_body">备份时间：%1$s\n包含 %2$d 个账户、%3$d 个分类、%4$d 笔记录。\n\n恢复会替换当前全部数据（当前数据会先自动备份到应用内）。</string>
+    <string name="restore_action">恢复</string>
+    <string name="restore_done">恢复完成</string>
+    <string name="restore_failed">无法读取这个备份文件：%1$s</string>
+    <string name="restore_invalid">这不是有效的 Trackly 备份文件</string>
+
+    <!-- 应用锁 -->
+    <string name="lock_title">Trackly 已锁定</string>
+    <string name="lock_unlock">解锁</string>
+    <string name="lock_prompt_title">解锁 Trackly</string>
+    <string name="lock_prompt_subtitle">验证身份后查看账本</string>
+    <string name="lock_enable_title">开启应用锁</string>
+
+    <!-- CSV 表头 -->
+    <string name="csv_header">日期,时间,类型,金额,分类,子类,账户,转入账户,备注</string>
+    <!-- 自动记账 -->
+    <string name="editor_error_screenshot">没有认出付款信息，换一张支付成功页或账单详情试试</string>
+    <string name="editor_recognizing">正在识别截图…</string>
+    <string name="editor_error_screenshot_unreadable">读取这张图片失败，换一张试试</string>
+    <string name="editor_duplicate_hint">%1$s 已有一笔 %2$s，可能重复</string>
+    <string name="editor_scan_screenshot">识别截图</string>
+    <string name="share_target_label">Trackly 记账</string>
+    <string name="capture_app_wechat">微信</string>
+    <string name="capture_app_alipay">支付宝</string>
+    <string name="capture_app_other">其他</string>
+    <string name="capture_title_expense">%1$s付款 %2$s</string>
+    <string name="capture_title_income">%1$s收入 %2$s</string>
+    <string name="capture_choose_category">点开选择分类</string>
+    <string name="capture_public_title">识别到一笔付款</string>
+    <string name="capture_action_record">记下</string>
+    <string name="capture_action_edit">修改</string>
+    <string name="capture_recorded_title">已记下 %1$s</string>
+    <string name="capture_transfer_title">刚在微信转了一笔账</string>
+    <string name="capture_transfer_text">没认出金额，点这里记一笔</string>
+    <string name="capture_channel_name">识别到的付款</string>
+    <string name="capture_channel_description">在微信、支付宝付款后提醒你确认入账</string>
+    <string name="pending_title">待确认</string>
+    <plurals name="pending_count">
+        <item quantity="other">%d 笔</item>
+    </plurals>
+    <string name="pending_ignore">忽略</string>
+    <string name="pending_ignored">已忽略这一笔</string>
+    <plurals name="pending_more">
+        <item quantity="other">还有 %d 笔</item>
+    </plurals>
+    <string name="pending_less">收起</string>
+    <string name="pending_choose_category">待选分类</string>
+    <string name="capture_accessibility_label">Trackly 自动记账</string>
+    <string name="capture_accessibility_description">在微信、支付宝付款成功时读取付款页面上的金额和商户，提醒你确认入账。微信的转账页面不让读文字，转完账后会截一次转账结果页来识别，图片识别完就丢弃，可以在 Trackly 里关掉。只接收这两个 App 的页面，不读取其他应用，也不做任何点击或输入。识别全部在手机上完成，Trackly 没有联网权限。</string>
+    <string name="auto_record_title">自动记账</string>
+    <string name="auto_record_intro">在微信、支付宝付款后自动认出这笔账，你确认一下就记好了；也可以把付款截图交给 Trackly 识别。</string>
+    <string name="auto_record_section_realtime">实时识别</string>
+    <string name="auto_record_accessibility">无障碍识别</string>
+    <string name="auto_record_accessibility_desc">只读取微信和支付宝的付款页面</string>
+    <string name="auto_record_transfer">识别微信转账</string>
+    <string name="auto_record_transfer_desc">微信不让读转账页面的文字，转完账后截一次结果页来识别，图片识别完就丢弃</string>
+    <string name="auto_record_on">已开启</string>
+    <string name="auto_record_off">未开启</string>
+    <string name="auto_record_notifications">确认通知</string>
+    <string name="auto_record_notifications_desc">识别到付款后提醒你确认</string>
+    <string name="auto_record_background">允许后台运行</string>
+    <string name="auto_record_background_desc">在应用信息 → 耗电管理里允许自启动和后台运行，系统才不会关掉识别</string>
+    <string name="auto_record_running">运行中</string>
+    <string name="auto_record_stopped">没在运行</string>
+    <string name="auto_record_stopped_hint">识别服务被系统停掉了，付款时不会提醒。请到无障碍设置里把「Trackly 自动记账」关掉再打开；并在应用信息 → 耗电管理里允许 Trackly 自启动和后台运行，否则还会被停掉。</string>
+    <string name="auto_record_restricted_hint">无障碍开关是灰色、或提示「受限制的设置」时：打开应用信息，点右上角 ⋮ →「允许受限制的设置」，再回来开启。</string>
+    <string name="auto_record_section_screenshot">截图识别</string>
+    <string name="auto_record_try_screenshot">选一张截图试试</string>
+    <string name="auto_record_screenshot_desc">支付成功页、账单详情都可以。平时在截图预览里点分享 →「Trackly 记账」，或在记账页右上角点识别</string>
+    <string name="auto_record_section_learned">记住的选择</string>
+    <string name="auto_record_learned">已记住的商户</string>
+    <string name="auto_record_learned_desc">同一商户下次自动用上次选的分类</string>
+    <plurals name="auto_record_learned_count">
+        <item quantity="other">%d 个</item>
+    </plurals>
+    <string name="auto_record_clear_title">清除记住的选择？</string>
+    <string name="auto_record_clear_body">清除后，商户的分类和支付方式对应的账户都要重新选一次。已经记下的账不受影响。</string>
+    <string name="auto_record_clear">清除</string>
+    <string name="auto_record_section_diagnostics">诊断</string>
+    <string name="auto_record_diagnostics">识别诊断</string>
+    <string name="auto_record_diagnostics_desc">在内存里保留最近读到的文字和页面事件，用来排查认不出的情况。开着时微信、支付宝的任意页面（包括聊天）都会被记下，用完请关掉，关掉即清空</string>
+    <string name="auto_record_diagnostics_empty">打开微信或支付宝的付款页面，或识别一张截图后，这里会显示读到的文字</string>
+    <string name="auto_record_diagnostics_none">没认出付款</string>
+    <string name="auto_record_diagnostics_failed">读取失败</string>
+    <string name="auto_record_diagnostics_screenshot">截图</string>
+    <string name="auto_record_diagnostics_events">页面事件</string>
+    <string name="auto_record_diagnostics_event_state">切换</string>
+    <string name="auto_record_diagnostics_event_content">变化</string>
+    <string name="auto_record_diagnostics_too_old">付款时间早于 10 分钟前，不提醒</string>
+    <string name="auto_record_diagnostics_repeated">30 秒内刚处理过这一笔</string>
+    <string name="auto_record_diagnostics_existing">已有这一笔，不再提醒</string>
+    <string name="auto_record_diagnostics_notified">已发通知</string>
+    <string name="auto_record_diagnostics_no_permission">没有通知权限，只放进了待确认</string>
+    <string name="page_kind_success">付款成功</string>
+    <string name="page_kind_detail">账单详情</string>
+    <string name="page_kind_refund">退款</string>
+    <string name="page_kind_receipt">收款</string>
+    <string name="auto_record_privacy">识别全部在手机上完成。Trackly 没有联网权限，读到的内容不会离开你的手机。</string>
+
+    <!-- 桌面快捷方式 -->
+    <string name="shortcut_add_short">记一笔</string>
+    <string name="shortcut_add_long">记一笔</string>
+</resources>

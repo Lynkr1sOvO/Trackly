@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  只接收微信和支付宝两个 App 的窗口变化：packageNames 由系统强制执行，别的 App 的内容 Trackly 收不到。
+  不做任何点击或输入。canTakeScreenshot：微信不让读转账页面的文字，转完账后截一次结果页来识别（可以在 Trackly 里关掉）。
+  flagRetrieveInteractiveWindows：付款弹窗、小程序页面可能不是有焦点的窗口，要能看到屏幕上的所有窗口。
+-->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:accessibilityEventTypes="typeWindowStateChanged|typeWindowContentChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagIncludeNotImportantViews|flagRetrieveInteractiveWindows"
+    android:canRetrieveWindowContent="true"
+    android:canTakeScreenshot="true"
+    android:description="@string/capture_accessibility_description"
+    android:isAccessibilityTool="false"
+    android:notificationTimeout="200"
+    android:packageNames="com.tencent.mm,com.eg.android.AlipayGphone"
+    tools:targetApi="31" />

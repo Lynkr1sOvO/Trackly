@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="window_background">#FFF6F6F9</color>
+    <color name="brand">#FF4F5BD5</color>
+    <color name="shortcut_background">#FFF1F2FD</color>
+</resources>
